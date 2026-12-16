@@ -6,5 +6,5 @@ export { definePinPad } from "./pin-pad.js";
 export { accessTokenHash, buildProof, jwkThumbprint } from "./proof.js";
 export { IdbDb, IndexedDbSecureStore, MemoryDb, MemorySecureStore, WebCryptoKeyProvider, } from "./storage.js";
 import { definePinPad } from "./pin-pad.js";
-// Register <fc-pin-pad> when there is a DOM.
+// Register <logres-pin-pad> (and backwards-compatible <fc-pin-pad> alias) when there is a DOM.
 definePinPad();

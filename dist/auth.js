@@ -37,7 +37,7 @@ export function parseEnrolmentQr(payload, allowedHttpOrigins = []) {
 }
 /** Structure only: scheme is https or http; the http policy is applied by the caller. */
 function parseQrShape(payload) {
-    const bad = () => new FieldAuthError("INVALID_ENROLMENT_CODE", "not a FlowCatalyst enrolment QR code");
+    const bad = () => new FieldAuthError("INVALID_ENROLMENT_CODE", "not a Logres enrolment QR code");
     const p = payload.trim();
     if (!p.startsWith(QR_PREFIX))
         throw bad();

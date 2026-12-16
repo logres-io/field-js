@@ -7,7 +7,7 @@ export type { FieldAuthErrorCode, ProviderErrorCode, PushErrorCode } from "./err
 export { PushStream, PushStreamEvent, SseParser, topicMatches } from "./push.js";
 export type { DeniedTopic, EventSourceLike, PushMessage, PushStreamEventType, PushStreamOptions, PushStreamState, ResetDetail, SseMessage, SubscribedDetail, } from "./push.js";
 export { definePinPad } from "./pin-pad.js";
-export type { FcPinPadElement, PinEventDetail } from "./pin-pad.js";
+export type { LogresPinPadElement, FcPinPadElement, PinEventDetail } from "./pin-pad.js";
 export { accessTokenHash, buildProof, jwkThumbprint } from "./proof.js";
 export { IdbDb, IndexedDbSecureStore, MemoryDb, MemorySecureStore, WebCryptoKeyProvider, } from "./storage.js";
 export type { KeyValueDb } from "./storage.js";
